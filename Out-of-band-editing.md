@@ -1,0 +1,5 @@
+Textmode is not a comfortable editing interface for most users. A MU* client mitigates that a bit by having a text area, which helps for back-and-forth interaction, but it's also not a good experience for most folks to mix your chat with your building commands. 
+
+No one is connecting to a MU* these days on a device that only does telnet, and this is an architecture that supports interactions other than telnet, so why force editing to be in telnet? Out-of-band editing allows users to keep up social interaction while working on builds, without having to keep commands straight or hop in and out of an editor program.
+
+![Interaction flow showing a user issuing an '@edit' command over telnet, that generates a link to edit a MURR resource in a web page.](http://files.latrani.net/img/MURR/OutOfBandEditing.png)
